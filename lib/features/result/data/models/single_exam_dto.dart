@@ -1,5 +1,5 @@
-// single_exam_dto.dart
 import 'package:json_annotation/json_annotation.dart';
+
 part 'single_exam_dto.g.dart';
 
 @JsonSerializable()
@@ -9,7 +9,9 @@ class SingleExamDto {
 
   SingleExamDto({required this.message, required this.exam});
 
-  factory SingleExamDto.fromJson(Map<String, dynamic> json) => _$SingleExamDtoFromJson(json);
+  factory SingleExamDto.fromJson(Map<String, dynamic> json) =>
+      _$SingleExamDtoFromJson(json);
+
   Map<String, dynamic> toJson() => _$SingleExamDtoToJson(this);
 }
 
@@ -34,6 +36,8 @@ class ExamDto {
     required this.createdAt,
   });
 
-  factory ExamDto.fromJson(Map<String, dynamic> json) => _$ExamDtoFromJson(json);
+  factory ExamDto.fromJson(Map<String, dynamic> json) =>
+      _$ExamDtoFromJson(json);
+
   Map<String, dynamic> toJson() => _$ExamDtoToJson(this);
 }

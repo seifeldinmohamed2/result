@@ -16,6 +16,8 @@ class ExamAnswerDto {
     required this.correct,
   });
 
-  factory ExamAnswerDto.fromJson(Map<String, dynamic> json) => _$ExamAnswerDtoFromJson(json);
+  factory ExamAnswerDto.fromJson(Map<String, dynamic> json) =>
+      _$ExamAnswerDtoFromJson(json);
+
   Map<String, dynamic> toJson() => _$ExamAnswerDtoToJson(this);
 }

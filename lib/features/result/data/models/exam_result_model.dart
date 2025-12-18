@@ -1,5 +1,6 @@
-import 'package:result/features/exam/domain/entities/exam_result.dart';
 import 'package:json_annotation/json_annotation.dart';
+
+import '../../domain/entities/exam_result.dart';
 
 part 'exam_result_model.g.dart';
 

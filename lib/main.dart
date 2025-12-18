@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'features/exam/presentation/pages/result_page.dart';
+import 'features/result/presentation/pages/result_page.dart';
 
 void main() {}
 

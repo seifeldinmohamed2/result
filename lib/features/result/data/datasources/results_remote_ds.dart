@@ -1,4 +1,3 @@
-import '../../../../core/network/exam_api.dart';
 import '../models/answer_model.dart';
 import '../models/exam_result_model.dart';
 
@@ -20,4 +19,10 @@ class ExamRemoteDataSource {
       total: dto.total,
     );
   }
+}
+
+class ExamApi {
+  Future<dynamic> getExamAnswers(String examId) async {}
+
+  Future<dynamic> getExamResult(String examId) async {}
 }

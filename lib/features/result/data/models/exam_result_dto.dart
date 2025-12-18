@@ -14,6 +14,8 @@ class ExamResultDto {
     required this.total,
   });
 
-  factory ExamResultDto.fromJson(Map<String, dynamic> json) => _$ExamResultDtoFromJson(json);
+  factory ExamResultDto.fromJson(Map<String, dynamic> json) =>
+      _$ExamResultDtoFromJson(json);
+
   Map<String, dynamic> toJson() => _$ExamResultDtoToJson(this);
 }
